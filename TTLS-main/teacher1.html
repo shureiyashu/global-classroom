@@ -1,0 +1,197 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Professor John Doe - Profile
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body { font-family: 'Roboto', sans-serif; }
+  </style>
+ </head>
+ <body class="font-roboto bg-gray-100 flex flex-col min-h-screen">
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md relative z-50">
+   <div class="container mx-auto px-4 py-2 flex justify-between items-center">
+    <div class="relative">
+     <button class="text-2xl font-bold text-blue-600 focus:outline-none" id="dropdownButton">
+      <i class="fas fa-bars">
+      </i>
+     </button>
+     <div class="absolute left-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-lg hidden z-50" id="dropdownMenu">
+      <a class="block px-4 py-2 text-gray-700 hover:bg-gray-100" href="globlaclass1.html">
+       Home
+      </a>
+      <a class="block px-4 py-2 text-gray-700 hover:bg-gray-100" href="liveclass.html">
+       Live Classes
+      </a>
+      <a class="block px-4 py-2 text-gray-700 hover:bg-gray-100" href="tools.html">
+       Tools
+      </a>
+      <a class="block px-4 py-2 text-gray-700 hover:bg-gray-100" href="teacher.html">
+       Professors
+      </a>
+     </div>
+    </div>
+    <a class="text-2xl font-bold text-blue-600 mx-auto" href="globlaclass1.html">
+     Global Classroom
+    </a>
+   </div>
+  </nav>
+  <main class="container mx-auto p-4 flex-grow">
+   <section class="mb-8 relative">
+    <div class="bg-white p-6 rounded-lg shadow-lg">
+     <div class="bg-blue-900 p-4 rounded-t-lg text-center w-full relative flex items-center justify-center">
+      <a class="absolute left-4 bg-blue-600 text-white px-6 py-3 rounded-full font-bold hover:bg-blue-700 transition duration-300 flex items-center justify-center" href="teacher.html" style="top: 50%; transform: translateY(-50%);">
+       <i class="fas fa-arrow-left text-xl">
+       </i>
+      </a>
+      <h2 class="text-3xl font-bold text-white">
+       Professor John Doe
+      </h2>
+      <a class="absolute right-4 bg-blue-600 text-white px-6 py-3 rounded-full font-bold hover:bg-blue-700 transition duration-300 flex items-center justify-center" href="chat.html" style="top: 50%; transform: translateY(-50%);">
+       Chat
+      </a>
+     </div>
+     <div class="flex flex-col md:flex-row justify-between mt-4 mb-8">
+      <div class="ml-4 flex-grow">
+       <h3 class="text-2xl font-bold mb-2">
+        About Professor John Doe
+       </h3>
+       <p class="text-gray-700 mb-4">
+        Professor John Doe is a renowned expert in Mathematics and Science with over 10 years of teaching experience.
+        <br/>
+        He has a passion for making complex concepts simple and accessible to students of all levels. His innovative teaching methods
+        <br/>
+        have inspired countless students to pursue careers in STEM fields.
+       </p>
+       <h3 class="text-2xl font-bold mb-2">
+        Education
+       </h3>
+       <p class="text-gray-700 mb-4">
+        - Ph.D. in Mathematics, University of Cambridge
+        <br/>
+        - M.Sc. in Physics, Massachusetts Institute of Technology (MIT)
+        <br/>
+        - B.Sc. in Mathematics, Stanford University
+       </p>
+       <h3 class="text-2xl font-bold mb-2">
+        Awards and Honors
+       </h3>
+       <p class="text-gray-700 mb-4">
+        - Fields Medal in Mathematics, 2019
+        <br/>
+        - National Science Foundation (NSF) Career Award, 2017
+       </p>
+       <h3 class="text-2xl font-bold mb-2">
+        Contact Information
+       </h3>
+       <p class="text-gray-700 mb-4">
+        Email: johndoe@example.com
+        <br/>
+        Phone: (123) 456-7890
+       </p>
+       <h3 class="text-2xl font-bold mb-2">
+        Rate Professor John Doe
+       </h3>
+       <div class="flex items-center mb-4">
+        <span class="text-gray-700 mr-2">
+         Your Rating:
+        </span>
+        <div class="flex">
+         <i class="far fa-star text-yellow-500 cursor-pointer" data-rating="1">
+         </i>
+         <i class="far fa-star text-yellow-500 cursor-pointer" data-rating="2">
+         </i>
+         <i class="far fa-star text-yellow-500 cursor-pointer" data-rating="3">
+         </i>
+         <i class="far fa-star text-yellow-500 cursor-pointer" data-rating="4">
+         </i>
+         <i class="far fa-star text-yellow-500 cursor-pointer" data-rating="5">
+         </i>
+        </div>
+       </div>
+       <div class="text-gray-700" id="ratingMessage">
+       </div>
+       <h3 class="text-2xl font-bold mb-2 mt-4">
+        Current Rating
+       </h3>
+       <div class="flex items-center">
+        <div class="flex">
+         <i class="fas fa-star text-yellow-500">
+         </i>
+         <i class="fas fa-star text-yellow-500">
+         </i>
+         <i class="fas fa-star text-yellow-500">
+         </i>
+         <i class="fas fa-star text-yellow-500">
+         </i>
+         <i class="far fa-star text-yellow-500">
+         </i>
+        </div>
+        <span class="text-gray-700 ml-2">
+         4.0 out of 5 stars
+        </span>
+       </div>
+      </div>
+      <div class="flex-shrink-0 mt-4 md:mt-0">
+       <div class="p-1 rounded-full">
+        <img alt="Professor John Doe, a middle-aged man with glasses and a friendly smile" class="mx-auto mb-4 w-30 h-30 rounded-full" height="130" src="https://cdn.discordapp.com/attachments/1326839781698703361/1327109270294237366/TEtl4MyP8A6WAxCi6o3SRcHSUTllPkSYMGlnMnEkDfvelXDUA.webp?ex=6781de52&is=67808cd2&hm=a2a617084242b07c6a6f2679a4c626d886e0a1d9f7376971654c52df5b285b83&" width="100"/>
+       </div>
+      </div>
+     </div>
+     <!-- Feedback Section -->
+     <div class="bg-gray-100 p-6 rounded-lg shadow-md mt-8">
+      <h3 class="text-2xl font-bold mb-2">
+       Anonymous Feedback
+      </h3>
+      <form>
+       <div class="mb-4">
+        <label class="block text-gray-700 text-sm font-bold mb-2" for="feedback">
+         Your Feedback
+        </label>
+        <textarea class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="feedback" name="feedback" placeholder="Write your feedback here..." rows="6">
+        </textarea>
+       </div>
+       <div class="text-center">
+        <button class="bg-blue-600 text-white px-6 py-2 rounded-full font-bold hover:bg-blue-700 focus:outline-none focus:shadow-outline" type="submit">
+         Submit
+        </button>
+       </div>
+      </form>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="bg-gray-800 text-white py-8 mt-auto">
+   <div class="container mx-auto text-center">
+    <p>
+     © 2025 Global Classroom. All rights reserved.
+    </p>
+   </div>
+  </footer>
+  <script>
+   document.getElementById('dropdownButton').addEventListener('click', function() {
+      document.getElementById('dropdownMenu').classList.toggle('hidden');
+    });
+   document.querySelectorAll('.fa-star').forEach(star => {
+    star.addEventListener('click', function() {
+     const rating = this.getAttribute('data-rating');
+     document.querySelectorAll('.fa-star').forEach(s => {
+      s.classList.remove('fas');
+      s.classList.add('far');
+     });
+     for (let i = 0; i < rating; i++) {
+      document.querySelectorAll('.fa-star')[i].classList.remove('far');
+      document.querySelectorAll('.fa-star')[i].classList.add('fas');
+     }
+     document.getElementById('ratingMessage').innerText = `You rated Professor John Doe ${rating} out of 5 stars.`;
+    });
+   });
+  </script>
+ </body>
+</html>

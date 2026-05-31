@@ -1,0 +1,94 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Global Classroom Professors
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body { font-family: 'Roboto', sans-serif; }
+  </style>
+ </head>
+ <body class="font-roboto bg-gray-100 flex flex-col min-h-screen">
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md">
+   <div class="container mx-auto px-4 py-2 flex justify-between items-center">
+    <div class="relative">
+     <button class="text-2xl font-bold text-blue-600 focus:outline-none" id="dropdownButton">
+      <i class="fas fa-bars">
+      </i>
+     </button>
+     <div class="absolute left-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-lg hidden" id="dropdownMenu">
+      <a class="block px-4 py-2 text-gray-700 hover:bg-gray-100" href="globlaclass1.html">
+       Home
+      </a>
+      <a class="block px-4 py-2 text-gray-700 hover:bg-gray-100" href="liveclass.html">
+       Live Classes
+      </a>
+      <a class="block px-4 py-2 text-gray-700 hover:bg-gray-100" href="tools.html">
+       Tools
+      </a>
+      <a class="block px-4 py-2 text-gray-700 hover:bg-gray-100" href="teacher.html">
+       professors
+      </a>
+     </div>
+    </div>
+    <a class="text-2xl font-bold text-blue-600 mx-auto" href="globlaclass1.html">
+     Global Classroom
+    </a>
+   </div>
+  </nav>
+  <main class="container mx-auto p-4 flex-grow">
+   <section class="mb-8">
+    <h2 class="text-3xl font-bold mb-4">
+     Our Professors
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+     <a class="bg-white p-6 rounded-lg shadow-lg block hover:shadow-xl transition-shadow duration-300" href="teacher1.html">
+      <img alt="Professor John Doe, a middle-aged man with glasses and a friendly smile" class="mx-auto mb-4 w-24 h-24 rounded-full" height="100" src="https://cdn.discordapp.com/attachments/1326839781698703361/1327109270294237366/TEtl4MyP8A6WAxCi6o3SRcHSUTllPkSYMGlnMnEkDfvelXDUA.webp?ex=6781de52&is=67808cd2&hm=a2a617084242b07c6a6f2679a4c626d886e0a1d9f7376971654c52df5b285b83&" width="100"/>
+      <h3 class="text-xl font-bold mb-2">
+       Professor John Doe
+      </h3>
+      <p class="text-gray-700">
+       Expert in Mathematics and Science with over 10 years of teaching experience.
+      </p>
+     </a>
+     <a class="bg-white p-6 rounded-lg shadow-lg block hover:shadow-xl transition-shadow duration-300" href="teacher2.html">
+      <img alt="Professor Jane Smith, a young woman with long hair and a professional demeanor" class="mx-auto mb-4 w-24 h-24 rounded-full" height="100" src="https://storage.googleapis.com/a1aa/image/q5rue7eNeYNL7obybrUTXHYQIbov1K2TLiwNMdfozXEvXeagC.jpg" width="100"/>
+      <h3 class="text-xl font-bold mb-2">
+       Professor Jane Smith
+      </h3>
+      <p class="text-gray-700">
+       Specializes in English Literature and Language Arts with a passion for creative writing.
+      </p>
+     </a>
+     <a class="bg-white p-6 rounded-lg shadow-lg block hover:shadow-xl transition-shadow duration-300" href="teacher3.html">
+      <img alt="Professor Emily Johnson, an older woman with short hair and a kind expression" class="mx-auto mb-4 w-24 h-24 rounded-full" height="100" src="https://storage.googleapis.com/a1aa/image/MRoYsbMbf7TjBq1XjBk442CVUUTgFQhvElhNBq2HcAl8yrBKA.jpg" width="100"/>
+      <h3 class="text-xl font-bold mb-2">
+       Professor Emily Johnson
+      </h3>
+      <p class="text-gray-700">
+       History and Social Studies expert with a focus on interactive learning.
+      </p>
+     </a>
+    </div>
+   </section>
+  </main>
+  <footer class="bg-gray-800 text-white py-8 mt-auto">
+   <div class="container mx-auto text-center">
+    <p>
+     © 2025 Global Classroom. All rights reserved.
+    </p>
+   </div>
+  </footer>
+  <script>
+   document.getElementById('dropdownButton').addEventListener('click', function() {
+      document.getElementById('dropdownMenu').classList.toggle('hidden');
+    });
+  </script>
+ </body>
+</html>
